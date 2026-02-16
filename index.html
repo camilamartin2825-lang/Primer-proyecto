@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+    
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Fuente de Google (opcional) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">MiLogo</h1>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <h2>Bienvenid@ a mi página</h2>
+        <p>Este es un espacio donde las ideas toman forma ✨</p>
+        <button onclick="mostrarMensaje()">Haz clic aquí</button>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <p>Aquí puedes contar quién eres y qué haces.</p>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios">
+        <h2>Servicios</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Servicio 1</h3>
+                <p>Descripción breve.</p>
+            </div>
+            <div class="card">
+                <h3>Servicio 2</h3>
+                <p>Descripción breve.</p>
+            </div>
+            <div class="card">
+                <h3>Servicio 3</h3>
+                <p>Descripción breve.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form>
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu email" required>
+            <textarea placeholder="Tu mensaje" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Mi Página Web - Todos los derechos reservados</p>
+    </footer>
+
+    <!-- Script -->
+    <script>
+        function mostrarMensaje() {
+            alert("Gracias por visitar mi página 🚀");
+        }
+    </script>
+
+</body>
+</html>
